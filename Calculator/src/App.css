@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Center container */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass Calculator */
+.calculator {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 
+    0 0 25px rgba(0, 255, 255, 0.2),
+    0 0 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Display */
+.calculator input {
+  width: 100%;
+  height: 70px;
+  border: none;
+  outline: none;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  padding: 15px;
+  font-size: 32px;
+  text-align: right;
+  color: #00fff7;
+  background: rgba(0, 0, 0, 0.7);
+  box-shadow: inset 0 0 10px rgba(0,255,255,0.5);
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 75px);
+  gap: 12px;
+}
+
+/* Default button */
+button {
+  height: 65px;
+  border: none;
+  border-radius: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 
+    0 5px 10px rgba(0,0,0,0.5),
+    inset 0 0 5px rgba(255,255,255,0.1);
+  transition: 0.2s;
+}
+
+/* Hover Effect */
+button:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Click Effect */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Operator Buttons */
+.operator {
+  background: linear-gradient(135deg, #ff7b00, #ffb347);
+  color: #000;
+  font-weight: bold;
+}
+
+/* Equal Button */
+.equal {
+  background: linear-gradient(135deg, #00ff87, #00c9ff);
+  color: black;
+  font-weight: bold;
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+/* Zero button */
+.zero {
+  grid-column: span 2;
+}
+
+/* Special Glow Animation */
+.equal:hover {
+  box-shadow: 0 0 25px #00ffcc, 0 0 50px #00c9ff;
+}
